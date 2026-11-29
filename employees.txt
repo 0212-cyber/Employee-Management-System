@@ -1,0 +1,4 @@
+Full-Time|1|Rahim Uddin|IT|Developer|60000.0|8000.0
+Administrative|2|Karim Hossain|HR|HR Officer|40000.0|5000.0
+Part-Time|3|Tanvir Ahmed|Marketing|Writer|20000.0|2000.0
+Full-Time|4|Nusrat Jahan|Marketing|Online|30000.0|1000.0
